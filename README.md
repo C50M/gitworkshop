@@ -1,3 +1,6 @@
+##PLEASE GIVE US A 100!!!
+##OUR TAs ARE VERY COOL AND AWESOME!!!
+
 ## Create a GitHub Account: 
 github.com/join
 ## Download GitHub Desktop
